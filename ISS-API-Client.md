@@ -14,14 +14,14 @@ total 72
 -rw-r--r--  1 maksim.alekseev  staff    12K Jun 14 16:48 SU26205RMFS3.xml
 ```
 
-It is also faster to query, although not much:
+It is also 20-40% faster to query:
 
 ```
 Benchmark                              Mode  Cnt  Score   Error  Units
-ISSAccessSpeedBenchmark.testIndexCsv   avgt   15  0.056 ± 0.004   s/op
-ISSAccessSpeedBenchmark.testIndexHtml  avgt   15  0.081 ± 0.006   s/op
-ISSAccessSpeedBenchmark.testIndexJson  avgt   15  0.069 ± 0.007   s/op
-ISSAccessSpeedBenchmark.testIndexXml   avgt   15  0.084 ± 0.005   s/op
+ISSAccessSpeedBenchmark.testIndexCsv   avgt    9  0.054 ± 0.010   s/op
+ISSAccessSpeedBenchmark.testIndexHtml  avgt   15  0.080 ± 0.007   s/op
+ISSAccessSpeedBenchmark.testIndexJson  avgt   15  0.069 ± 0.005   s/op
+ISSAccessSpeedBenchmark.testIndexXml   avgt   15  0.089 ± 0.005   s/op
 ```
 
 ## Server-side caching issues
