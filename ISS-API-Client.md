@@ -17,11 +17,15 @@ total 72
 It is also 20-40% faster to query:
 
 ```
-Benchmark                              Mode  Cnt  Score   Error  Units
-ISSAccessSpeedBenchmark.testIndexCsv   avgt    9  0.054 ± 0.010   s/op
-ISSAccessSpeedBenchmark.testIndexHtml  avgt   15  0.080 ± 0.007   s/op
-ISSAccessSpeedBenchmark.testIndexJson  avgt   15  0.069 ± 0.005   s/op
-ISSAccessSpeedBenchmark.testIndexXml   avgt   15  0.089 ± 0.005   s/op
+Benchmark                                  Mode  Cnt  Score   Error  Units
+ISSAccessSpeedBenchmark.testBondsListCsv   avgt   20  0.475 ± 0.073   s/op
+ISSAccessSpeedBenchmark.testBondsListHtml  avgt   20  0.708 ± 0.062   s/op
+ISSAccessSpeedBenchmark.testBondsListJson  avgt   20  0.602 ± 0.029   s/op
+ISSAccessSpeedBenchmark.testBondsListXml   avgt   20  0.733 ± 0.050   s/op
+ISSAccessSpeedBenchmark.testIndexCsv       avgt   20  0.098 ± 0.015   s/op
+ISSAccessSpeedBenchmark.testIndexHtml      avgt   20  0.122 ± 0.019   s/op
+ISSAccessSpeedBenchmark.testIndexJson      avgt   20  0.105 ± 0.016   s/op
+ISSAccessSpeedBenchmark.testIndexXml       avgt   20  0.141 ± 0.021   s/op
 ```
 
 ## Server-side caching issues
