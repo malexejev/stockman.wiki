@@ -87,3 +87,5 @@ Still need to verify with other methods and invoking long methods from multiple 
 
 ## HTTP Client Library
 Decided to go with new `jdk.incubator.http.HttpClient` from Java 10. It adds some PITA when configuring in Maven, but does not bring unnecessary dependencies and will be easier to configure in Java 11+, when it comes out of incubation.
+
+Supports sync and async HTTP calls and HTTP 2.0. Good enough to use now.
